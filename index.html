@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Special Topics in Speech Signal Processing · EEE9340</title>
+  <meta name="description" content="Lecture slides and tutorials for EEE9340 Special Topics in Speech Signal Processing, Yonsei University">
+  <style>
+    :root {
+      --ink: #1b2330;
+      --muted: #5f6b7a;
+      --line: #e3e7ec;
+      --bg: #ffffff;
+      --soft: #f5f7fa;
+      --accent: #00205b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6eaf0;
+        --muted: #9aa5b3;
+        --line: #2a323d;
+        --bg: #12161c;
+        --soft: #1a2029;
+        --accent: #8fb0e6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 48px; }
+    .course { margin: 0; color: var(--muted); font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; }
+    h1 { margin: 6px 0 8px; font-size: 40px; line-height: 1.15; letter-spacing: -0.01em; }
+    .byline { margin: 0 0 10px; font-weight: 600; }
+    .lead { margin: 0; color: var(--muted); }
+    .lead em { font-style: italic; }
+    .actions { margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .button {
+      display: inline-block; padding: 8px 14px; border-radius: 8px; font-size: 14px; font-weight: 600;
+      text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--soft);
+    }
+    .button.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+    .button:hover { filter: brightness(1.06); }
+    h2 {
+      margin: 48px 0 8px; font-size: 13px; color: var(--muted); font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .decks { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+    .decks li { border-bottom: 1px solid var(--line); }
+    .decks a {
+      display: grid; grid-template-columns: 56px 1fr auto; align-items: baseline; gap: 12px;
+      padding: 14px 4px; color: inherit; text-decoration: none;
+    }
+    .decks a:hover { background: var(--soft); }
+    .no { color: var(--accent); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .title { font-weight: 600; }
+    .desc { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+    .nowrap { white-space: nowrap; }
+    .pdf { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .decks a:hover .pdf { color: var(--accent); }
+    .decks.archive a { grid-template-columns: 1fr auto; }
+    footer {
+      margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: inherit; }
+    @media (max-width: 520px) {
+      main { padding-top: 40px; }
+      h1 { font-size: 32px; }
+      .decks a { grid-template-columns: 52px 1fr auto; gap: 8px; }
+      .decks.archive a { grid-template-columns: 1fr auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="course">EEE9340 · Yonsei University</p>
+    <h1>Special Topics in Speech Signal Processing</h1>
+    <p class="byline">Eunwoo Song</p>
+    <p class="lead">From speech production to neural text-to-speech</p>
+    <div class="actions">
+      <a class="button" href="syllabus.pdf">Syllabus</a>
+      <a class="button" href="https://github.com/slailab/course-special-topics-speech-signal-processing" target="_blank" rel="noopener">GitHub</a>
+      <a class="button primary" href="https://slai.yonsei.ac.kr/" target="_blank" rel="noopener">SLAI Lab <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <h2>Lecture slides</h2>
+    <ol class="decks">
+      <li><a href="slides/00-introduction.pdf"><span class="no">00</span>
+        <span class="title">Introduction<span class="desc">Course overview</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/01-speech-synthesis-overview.pdf"><span class="no">01</span>
+        <span class="title">Speech synthesis overview<span class="desc">TTS acoustic model · Zero-shot voice cloning</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/02-human-speech-production.pdf"><span class="no">02</span>
+        <span class="title">Human speech production<span class="desc">Speech production model · Speech analysis</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/03-parametric-vocoder.pdf"><span class="no">03</span>
+        <span class="title">Parametric vocoder<span class="desc">Source-filter model · Pulse or noise · Mixed excitation</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/04-neural-vocoder.pdf"><span class="no">04</span>
+        <span class="title">Neural vocoder<span class="desc">WaveNet · Parallel WaveGAN · HiFi-GAN · BigVGAN</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/05-data-preprocessing.pdf"><span class="no">05</span>
+        <span class="title">Data preprocessing<span class="desc">Audio preprocessing · Text preprocessing · Text-audio alignment</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/06-statistical-parametric-speech-synthesis.pdf"><span class="no">06</span>
+        <span class="title">Statistical parametric speech synthesis<span class="desc">Duration and acoustic models · Linguistic features</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/07-neural-acoustic-models.pdf"><span class="no">07</span>
+        <span class="title">Neural acoustic models<span class="desc">Tacotron 2 · FastSpeech 2 · Matcha-TTS</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/08-language-models.pdf"><span class="no">08</span>
+        <span class="title">Language models<span class="desc">BERT · GPT · RLHF</span></span><span class="pdf">PDF</span></a></li>
+      <li><a href="slides/09-large-scale-tts.pdf"><span class="no">09</span>
+        <span class="title">Large-scale text-to-speech<span class="desc">Voicebox · CosyVoice</span></span><span class="pdf">PDF</span></a></li>
+    </ol>
+
+    <h2>Tutorials</h2>
+    <ol class="decks">
+      <li><a href="tutorials/preprocess/"><span class="no">T1</span>
+        <span class="title">Preprocess<span class="desc">Audio preprocessing · Text processing · Forced alignment</span></span><span class="pdf">Guide</span></a></li>
+    </ol>
+
+    <h2>Archive</h2>
+    <ul class="decks archive">
+      <li><a href="https://github.com/slailab/course-special-topics-speech-signal-processing/tree/2026-2" target="_blank" rel="noopener">
+        <span class="title">Fall 2026</span><span class="pdf">GitHub</span></a></li>
+    </ul>
+
+    <footer>
+      Lecture slides and syllabus licensed under
+      <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.
+      Third-party content in the slides is not covered by this license.
+      Tutorials: see <a href="https://github.com/slailab/course-special-topics-speech-signal-processing#license">License</a>.
+    </footer>
+  </main>
+</body>
+</html>

@@ -10,3 +10,9 @@ tutorials/data/preprocess/
 # downloaded datasets; only the example data in tutorials/data/raw is tracked
 tutorials/data/raw/*
 !tutorials/data/raw/example_dataset_16k/
+
+# system and Office lock files
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
