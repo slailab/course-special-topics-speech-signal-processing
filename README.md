@@ -32,7 +32,7 @@ The lecture slides (PDF) will be published in `lectures/` at the end of the seme
 To download only the tutorial you need (here: `preprocess`) together with the shared data folder:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/slailab/course-speech-signal-processing-2026.git course
+git clone --depth 1 --filter=blob:none --sparse -b 2026-2 https://github.com/slailab/course-special-topics-speech-signal-processing.git course
 cd course
 git sparse-checkout set tutorials/preprocess tutorials/data
 cd tutorials/preprocess
@@ -40,7 +40,7 @@ cd tutorials/preprocess
 
 Then follow the README of the tutorial. On Google Colab, run the same commands in a cell, prefixing each line with `!` (use `%cd` instead of `cd`).
 
-To download everything instead: `git clone --depth 1 https://github.com/slailab/course-speech-signal-processing-2026.git`.
+To download everything instead: `git clone --depth 1 -b 2026-2 https://github.com/slailab/course-special-topics-speech-signal-processing.git`.
 
 ## Code style
 

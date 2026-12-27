@@ -29,7 +29,7 @@ Tested with **Python 3.11** (recommended). Other versions may work, but the pinn
 Download this tutorial, the preprocess tutorial and the shared data folder from the course repository (see the [course README](../../README.md) for other options):
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/slailab/course-speech-signal-processing-2026.git course
+git clone --depth 1 --filter=blob:none --sparse -b 2026-2 https://github.com/slailab/course-special-topics-speech-signal-processing.git course
 cd course
 git sparse-checkout set tutorials/preprocess tutorials/spss tutorials/data
 cd tutorials/spss
