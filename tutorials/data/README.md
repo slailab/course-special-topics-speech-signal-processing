@@ -53,4 +53,4 @@ Each dataset folder has a `manifest.jsonl` at its root: one utterance per line (
 1. Add `datasets/<name>/download.sh`: download into `raw/` and keep the original layout as extracted.
 2. Add `datasets/<name>/make_manifest.py`: write `manifest.jsonl` at the dataset root with the fields above; `source_audio` points into the original layout.
 3. Add a row to the table above (content, size, license).
-4. Point a tutorial's `config.yaml` (`paths.manifest`) to the new manifest.
+4. Add a config for the dataset in `tutorials/preprocess/configs/`: copy an existing one, then set `paths.manifest` to the new manifest and `paths.work` to a new output folder. To use the result in the spss tutorial, set `paths.manifest` in `tutorials/spss/config.yaml` to the `manifest.jsonl` in that output folder.
